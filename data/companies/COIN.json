@@ -226,7 +226,7 @@
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-11-27",
+ "earnings_checked": "2026-12-01",
  "ratings": [
   {
    "period": "2026-11-01",
@@ -273,20 +273,20 @@
    "analysts": 44
   }
  ],
- "ratings_checked": "2026-11-27",
+ "ratings_checked": "2026-12-01",
  "price_target": {
-  "mean": 206.32,
+  "mean": 205.92,
   "high": 330,
   "low": 120,
-  "median": 204,
-  "as_of": "2026-11-10",
+  "median": 200,
+  "as_of": "2026-12-01",
   "source": "fmp"
  },
- "price_target_checked": "2026-11-10",
+ "price_target_checked": "2026-12-01",
  "target_sources": {
   "fmp": {
    "status": "covered",
-   "checked": "2026-11-10"
+   "checked": "2026-12-01"
   }
  }
 }

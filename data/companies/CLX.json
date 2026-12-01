@@ -222,7 +222,7 @@
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-11-27",
+ "earnings_checked": "2026-12-01",
  "ratings": [
   {
    "period": "2026-11-01",
@@ -269,7 +269,7 @@
    "analysts": 27
   }
  ],
- "ratings_checked": "2026-11-27",
+ "ratings_checked": "2026-12-01",
  "price_target": null,
  "price_target_checked": "2026-11-10",
  "target_sources": {
@@ -279,7 +279,7 @@
   },
   "alphavantage": {
    "status": "not_covered",
-   "checked": "2026-11-16"
+   "checked": "2026-12-01"
   }
  }
 }
