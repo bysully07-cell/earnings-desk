@@ -240,8 +240,19 @@
    "result": "miss"
   }
  ],
- "earnings_checked": "2026-12-01",
+ "earnings_checked": "2026-12-02",
  "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 1,
+   "buy": 10,
+   "hold": 13,
+   "sell": 2,
+   "strong_sell": 1,
+   "score": 2.7,
+   "consensus": "Hold",
+   "analysts": 27
+  },
   {
    "period": "2026-11-01",
    "strong_buy": 1,
@@ -274,20 +285,9 @@
    "score": 2.64,
    "consensus": "Hold",
    "analysts": 25
-  },
-  {
-   "period": "2026-08-01",
-   "strong_buy": 2,
-   "buy": 9,
-   "hold": 10,
-   "sell": 3,
-   "strong_sell": 1,
-   "score": 2.68,
-   "consensus": "Hold",
-   "analysts": 25
   }
  ],
- "ratings_checked": "2026-12-01",
+ "ratings_checked": "2026-12-02",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}

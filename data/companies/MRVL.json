@@ -15,16 +15,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q3",
-   "period_start": "2024-08-04",
-   "period_end": "2024-11-02",
-   "revenue": 1516100000,
-   "gross_profit": 349400000,
-   "operating_income": -702800000,
-   "eps_diluted": -0.78,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q4",
    "period_start": "2024-11-03",
    "period_end": "2025-02-01",
@@ -103,9 +93,26 @@
    "operating_income": 459700000,
    "eps_diluted": 0.33,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q3",
+   "period_start": "2026-08-02",
+   "period_end": "2026-10-31",
+   "revenue": 3155200000,
+   "gross_profit": 1667300000,
+   "operating_income": 643900000,
+   "eps_diluted": 0.75,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-01",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-28",
@@ -170,13 +177,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000142/0001835632-24-000142-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-05-31",
-   "period": "2024-05-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000063/mrvl-20240504.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000063/0001835632-24-000063-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2024-03-13",
    "period": "2024-02-03",
@@ -201,13 +201,6 @@
  "note": null,
  "earnings": [
   {
-   "period": "2025-12-31",
-   "actual": 0.76,
-   "estimate": 0.7495,
-   "surprise_pct": 1.4009,
-   "result": "beat"
-  },
-  {
    "period": "2026-03-31",
    "actual": 0.8,
    "estimate": 0.8033,
@@ -227,10 +220,28 @@
    "estimate": 0.9422,
    "surprise_pct": -0.2335,
    "result": "inline"
+  },
+  {
+   "period": "2026-12-31",
+   "actual": 1.11,
+   "estimate": 1.1133,
+   "surprise_pct": -0.2964,
+   "result": "inline"
   }
  ],
- "earnings_checked": "2026-12-01",
+ "earnings_checked": "2026-12-02",
  "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 11,
+   "buy": 33,
+   "hold": 6,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.9,
+   "consensus": "Buy",
+   "analysts": 50
+  },
   {
    "period": "2026-11-01",
    "strong_buy": 13,
@@ -263,20 +274,9 @@
    "score": 1.88,
    "consensus": "Buy",
    "analysts": 50
-  },
-  {
-   "period": "2026-08-01",
-   "strong_buy": 13,
-   "buy": 29,
-   "hold": 7,
-   "sell": 0,
-   "strong_sell": 0,
-   "score": 1.88,
-   "consensus": "Buy",
-   "analysts": 49
   }
  ],
- "ratings_checked": "2026-12-01",
+ "ratings_checked": "2026-12-02",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}

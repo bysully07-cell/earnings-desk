@@ -15,18 +15,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q3",
-   "period_start": "2024-08-01",
-   "period_end": "2024-10-31",
-   "revenue": 169588000000,
-   "gross_profit": 42248000000,
-   "operating_income": 6708000000,
-   "eps_diluted": 0.57,
-   "derived": [
-    "gross_profit"
-   ]
-  },
-  {
    "fiscal_period": "FY2025 Q4",
    "period_start": "2024-11-01",
    "period_end": "2025-01-31",
@@ -115,9 +103,28 @@
    "derived": [
     "gross_profit"
    ]
+  },
+  {
+   "fiscal_period": "FY2027 Q3",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-31",
+   "revenue": 188835000000,
+   "gross_profit": 47832000000,
+   "operating_income": 7770000000,
+   "eps_diluted": 0.62,
+   "derived": [
+    "gross_profit"
+   ]
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-30",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-28",
@@ -182,13 +189,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/0000104169-24-000141-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-06-07",
-   "period": "2024-04-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/wmt-20240430.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/0000104169-24-000105-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2024-03-15",
    "period": "2024-01-31",
@@ -241,8 +241,19 @@
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-01",
+ "earnings_checked": "2026-12-02",
  "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 13,
+   "buy": 30,
+   "hold": 6,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.86,
+   "consensus": "Buy",
+   "analysts": 49
+  },
   {
    "period": "2026-11-01",
    "strong_buy": 12,
@@ -275,20 +286,9 @@
    "score": 1.88,
    "consensus": "Buy",
    "analysts": 48
-  },
-  {
-   "period": "2026-08-01",
-   "strong_buy": 14,
-   "buy": 29,
-   "hold": 5,
-   "sell": 0,
-   "strong_sell": 0,
-   "score": 1.81,
-   "consensus": "Buy",
-   "analysts": 48
   }
  ],
- "ratings_checked": "2026-12-01",
+ "ratings_checked": "2026-12-02",
  "price_target": {
   "mean": 129.5,
   "high": 155,

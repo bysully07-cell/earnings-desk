@@ -14,16 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q2",
-   "period_start": "2024-07-27",
-   "period_end": "2024-10-25",
-   "revenue": 1658000000,
-   "gross_profit": 1177000000,
-   "operating_income": 345000000,
-   "eps_diluted": 1.42,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q3",
    "period_start": "2024-10-26",
    "period_end": "2025-01-24",
@@ -62,7 +52,7 @@
    "fiscal_period": "FY2026 Q2",
    "period_start": "2025-07-26",
    "period_end": "2025-10-24",
-   "revenue": 1705000000,
+   "revenue": 1534000000,
    "gross_profit": 1227000000,
    "operating_income": 399000000,
    "eps_diluted": 1.51,
@@ -82,7 +72,7 @@
    "fiscal_period": "FY2026 Q4",
    "period_start": "2026-01-24",
    "period_end": "2026-04-24",
-   "revenue": 1421000000,
+   "revenue": 1592000000,
    "gross_profit": 1365000000,
    "operating_income": 532000000,
    "eps_diluted": 2.03,
@@ -102,9 +92,26 @@
    "operating_income": 484000000,
    "eps_diluted": 1.88,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q2",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-30",
+   "revenue": 2096000000,
+   "gross_profit": 1517000000,
+   "operating_income": 577000000,
+   "eps_diluted": 2.27,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-01",
+   "period": "2026-10-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/0001193125-26-483827-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-09-02",
@@ -176,13 +183,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017024071327/0000950170-24-071327-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-02-29",
-   "period": "2024-01-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017024023115/ntap-20240126.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017024023115/0000950170-24-023115-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2023-06-14",
    "period": "2023-04-28",
@@ -199,13 +199,6 @@
  ],
  "note": null,
  "earnings": [
-  {
-   "period": "2025-12-31",
-   "actual": 2.05,
-   "estimate": 1.9234,
-   "surprise_pct": 6.5821,
-   "result": "beat"
-  },
   {
    "period": "2026-03-31",
    "actual": 2.12,
@@ -226,10 +219,28 @@
    "estimate": 2.163,
    "surprise_pct": 19.2788,
    "result": "beat"
+  },
+  {
+   "period": "2026-12-31",
+   "actual": 2.84,
+   "estimate": 2.6603,
+   "surprise_pct": 6.7549,
+   "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-01",
+ "earnings_checked": "2026-12-02",
  "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 3,
+   "buy": 10,
+   "hold": 16,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 2.45,
+   "consensus": "Buy",
+   "analysts": 29
+  },
   {
    "period": "2026-11-01",
    "strong_buy": 3,
@@ -262,20 +273,9 @@
    "score": 2.43,
    "consensus": "Buy",
    "analysts": 28
-  },
-  {
-   "period": "2026-08-01",
-   "strong_buy": 3,
-   "buy": 10,
-   "hold": 14,
-   "sell": 1,
-   "strong_sell": 0,
-   "score": 2.46,
-   "consensus": "Buy",
-   "analysts": 28
   }
  ],
- "ratings_checked": "2026-12-01",
+ "ratings_checked": "2026-12-02",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}
