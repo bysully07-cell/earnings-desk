@@ -14,18 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q2",
-   "period_start": "2024-07-27",
-   "period_end": "2024-10-25",
-   "revenue": 8403000000,
-   "gross_profit": 5457000000,
-   "operating_income": 1595000000,
-   "eps_diluted": 0.99,
-   "derived": [
-    "gross_profit"
-   ]
-  },
-  {
    "fiscal_period": "FY2025 Q3",
    "period_start": "2024-10-26",
    "period_end": "2025-01-24",
@@ -114,9 +102,28 @@
    "derived": [
     "gross_profit"
    ]
+  },
+  {
+   "fiscal_period": "FY2027 Q2",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-30",
+   "revenue": 9364000000,
+   "gross_profit": 6066000000,
+   "operating_income": 3333000000,
+   "eps_diluted": 2.2,
+   "derived": [
+    "gross_profit"
+   ]
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-02",
+   "period": "2026-10-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/mdt-20261030.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/0001628280-26-076741-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-09-03",
@@ -188,13 +195,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000072/0001613103-24-000072-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-02-27",
-   "period": "2024-01-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000011/mdt-20240126.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000011/0001613103-24-000011-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2023-06-22",
    "period": "2023-04-28",
@@ -240,7 +240,7 @@
    "result": "inline"
   }
  ],
- "earnings_checked": "2026-12-02",
+ "earnings_checked": "2026-12-03",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -287,7 +287,7 @@
    "analysts": 34
   }
  ],
- "ratings_checked": "2026-12-02",
+ "ratings_checked": "2026-12-03",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}
