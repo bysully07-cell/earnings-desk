@@ -14,16 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q2",
-   "period_start": "2024-08-01",
-   "period_end": "2024-10-31",
-   "revenue": 1095000000,
-   "gross_profit": 646000000,
-   "operating_income": 341000000,
-   "eps_diluted": 0.55,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q3",
    "period_start": "2024-11-01",
    "period_end": "2025-01-31",
@@ -102,9 +92,26 @@
    "operating_income": 252000000,
    "eps_diluted": 0.38,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q2",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-31",
+   "revenue": 1015000000,
+   "gross_profit": 592000000,
+   "operating_income": 308000000,
+   "eps_diluted": 0.48,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-03",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000059/bfb-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000059/0000014693-26-000059-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-09-02",
@@ -176,13 +183,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/14693/000001469324000086/0000014693-24-000086-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-03-06",
-   "period": "2024-01-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469324000016/bfb-20240131.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/14693/000001469324000016/0000014693-24-000016-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2023-06-16",
    "period": "2023-04-30",
@@ -221,14 +221,14 @@
    "result": "inline"
   },
   {
-   "period": "2027-06-30",
+   "period": "2026-12-31",
    "actual": 0.48,
    "estimate": 0.4712,
    "surprise_pct": 1.8676,
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-03",
+ "earnings_checked": "2026-12-04",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -275,7 +275,7 @@
    "analysts": 23
   }
  ],
- "ratings_checked": "2026-12-03",
+ "ratings_checked": "2026-12-04",
  "price_target": null,
  "price_target_checked": "2026-11-10",
  "target_sources": {

@@ -211,14 +211,14 @@
    "result": "inline"
   },
   {
-   "period": "2027-09-30",
+   "period": "2026-12-31",
    "actual": 1.23,
    "estimate": 1.1953,
    "surprise_pct": 2.903,
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-03",
+ "earnings_checked": "2026-12-04",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -265,7 +265,7 @@
    "analysts": 33
   }
  ],
- "ratings_checked": "2026-12-03",
+ "ratings_checked": "2026-12-04",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}

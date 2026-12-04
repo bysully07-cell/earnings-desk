@@ -14,16 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q3",
-   "period_start": "2024-08-04",
-   "period_end": "2024-11-02",
-   "revenue": 2530100000,
-   "gross_profit": 1005644000,
-   "operating_income": 318502000,
-   "eps_diluted": 5.14,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q4",
    "period_start": "2024-11-03",
    "period_end": "2025-02-01",
@@ -102,9 +92,26 @@
    "operating_income": 379641000,
    "eps_diluted": 6.55,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q3",
+   "period_start": "2026-08-02",
+   "period_end": "2026-10-31",
+   "revenue": 3081492000,
+   "gross_profit": 1247139000,
+   "operating_income": 345641000,
+   "eps_diluted": 5.9,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-03",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134326/ulta-20261031x10q.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134326/0001104659-26-134326-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-27",
@@ -169,13 +176,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837024012542/0001558370-24-012542-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-05-30",
-   "period": "2024-05-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837024008777/ulta-20240504x10q.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837024008777/0001558370-24-008777-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2024-03-26",
    "period": "2024-02-03",
@@ -200,13 +200,6 @@
  "note": null,
  "earnings": [
   {
-   "period": "2025-12-31",
-   "actual": 5.14,
-   "estimate": 4.7306,
-   "surprise_pct": 8.6543,
-   "result": "beat"
-  },
-  {
    "period": "2026-03-31",
    "actual": 8.01,
    "estimate": 8.1809,
@@ -226,9 +219,16 @@
    "estimate": 6.3094,
    "surprise_pct": 3.8134,
    "result": "beat"
+  },
+  {
+   "period": "2026-12-31",
+   "actual": 5.9,
+   "estimate": 5.7928,
+   "surprise_pct": 1.8506,
+   "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-03",
+ "earnings_checked": "2026-12-04",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -275,7 +275,7 @@
    "analysts": 34
   }
  ],
- "ratings_checked": "2026-12-03",
+ "ratings_checked": "2026-12-04",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}
