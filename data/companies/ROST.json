@@ -120,6 +120,13 @@
  "filings": [
   {
    "form": "10-Q",
+   "filed": "2026-12-07",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/rost-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/0000745732-26-000050-index.htm"
+  },
+  {
+   "form": "10-Q",
    "filed": "2026-09-01",
    "period": "2026-08-01",
    "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000041/rost-20260801.htm",
@@ -180,13 +187,6 @@
    "period": "2024-08-03",
    "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573224000050/rost-20240803.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573224000050/0000745732-24-000050-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "filed": "2024-06-12",
-   "period": "2024-05-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573224000035/rost-20240504.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573224000035/0000745732-24-000035-index.htm"
   },
   {
    "form": "10-K",

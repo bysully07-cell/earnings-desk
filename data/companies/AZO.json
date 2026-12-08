@@ -200,13 +200,6 @@
  "note": null,
  "earnings": [
   {
-   "period": "2025-12-31",
-   "actual": 31.04,
-   "estimate": 32.8338,
-   "surprise_pct": -5.4633,
-   "result": "miss"
-  },
-  {
    "period": "2026-03-31",
    "actual": 27.63,
    "estimate": 27.4009,
@@ -225,6 +218,13 @@
    "actual": 56.05,
    "estimate": 54.4026,
    "surprise_pct": 3.0282,
+   "result": "beat"
+  },
+  {
+   "period": "2027-03-31",
+   "actual": 37.51,
+   "estimate": 35.58,
+   "surprise_pct": 5.4244,
    "result": "beat"
   }
  ],
