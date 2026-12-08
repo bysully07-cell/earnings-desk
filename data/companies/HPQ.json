@@ -14,21 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2024 Q4",
-   "period_start": "2024-08-01",
-   "period_end": "2024-10-31",
-   "revenue": 14055000000,
-   "gross_profit": 3001000000,
-   "operating_income": 991000000,
-   "eps_diluted": 0.93,
-   "derived": [
-    "revenue",
-    "gross_profit",
-    "operating_income",
-    "eps_diluted"
-   ]
-  },
-  {
    "fiscal_period": "FY2025 Q1",
    "period_start": "2024-11-01",
    "period_end": "2025-01-31",
@@ -102,9 +87,31 @@
    "operating_income": 892000000,
    "eps_diluted": 0.71,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q4",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-31",
+   "revenue": 16004000000,
+   "gross_profit": 2800000000,
+   "operating_income": 844000000,
+   "eps_diluted": 0.84,
+   "derived": [
+    "revenue",
+    "gross_profit",
+    "operating_income",
+    "eps_diluted"
+   ]
   }
  ],
  "filings": [
+  {
+   "form": "10-K",
+   "filed": "2026-12-04",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/0000047217-26-000057-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-27",
@@ -195,13 +202,6 @@
    "period": "2022-10-31",
    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/0000047217-22-000068-index.htm"
-  },
-  {
-   "form": "10-K",
-   "filed": "2021-12-09",
-   "period": "2021-10-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721721000060/hpq-20211031.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/47217/000004721721000060/0000047217-21-000060-index.htm"
   }
  ],
  "note": null,
@@ -235,7 +235,7 @@
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-04",
+ "earnings_checked": "2026-12-08",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -282,7 +282,7 @@
    "analysts": 26
   }
  ],
- "ratings_checked": "2026-12-04",
+ "ratings_checked": "2026-12-08",
  "price_target": null,
  "price_target_checked": "2026-11-10",
  "target_sources": {

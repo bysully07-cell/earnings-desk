@@ -1,0 +1,218 @@
+{
+ "ticker": "SN",
+ "name": "SharkNinja",
+ "cik": 1957132,
+ "indexes": [
+  "SPX"
+ ],
+ "fiscal_year_end": "12-31",
+ "sources": {
+  "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "gross_profit": "GrossProfit",
+  "operating_income": "OperatingIncomeLoss",
+  "eps_diluted": "EarningsPerShareDiluted"
+ },
+ "quarters": [
+  {
+   "fiscal_period": "FY2025 Q1",
+   "period_start": "2025-01-01",
+   "period_end": "2025-03-31",
+   "revenue": 1222638000,
+   "gross_profit": 603226000,
+   "operating_income": 144946000,
+   "eps_diluted": 0.83,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q2",
+   "period_start": "2025-04-01",
+   "period_end": "2025-06-30",
+   "revenue": 1444876000,
+   "gross_profit": 708167000,
+   "operating_income": 168647000,
+   "eps_diluted": 0.98,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q3",
+   "period_start": "2025-07-01",
+   "period_end": "2025-09-30",
+   "revenue": 1630240000,
+   "gross_profit": 817469000,
+   "operating_income": 262891000,
+   "eps_diluted": 1.33,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q4",
+   "period_start": "2025-10-01",
+   "period_end": "2025-12-31",
+   "revenue": 2101434000,
+   "gross_profit": 1007628000,
+   "operating_income": 343797000,
+   "eps_diluted": 1.79,
+   "derived": [
+    "revenue",
+    "gross_profit",
+    "operating_income",
+    "eps_diluted"
+   ]
+  },
+  {
+   "fiscal_period": "FY2026 Q1",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "revenue": 1412806000,
+   "gross_profit": 694968000,
+   "operating_income": 164525000,
+   "eps_diluted": 0.85,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q2",
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "revenue": 1765476000,
+   "gross_profit": 860337000,
+   "operating_income": 179380000,
+   "eps_diluted": 0.92,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q3",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "revenue": 1976427000,
+   "gross_profit": 1170011000,
+   "operating_income": 442859000,
+   "eps_diluted": 2.39,
+   "derived": []
+  }
+ ],
+ "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "period": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/0001957132-26-000056-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-05",
+   "period": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000048/sharkninja-20260630.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000048/0001957132-26-000048-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-06",
+   "period": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000035/sharkninja-20260331.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000035/0001957132-26-000035-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-03-02",
+   "period": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/0001957132-26-000015-index.htm"
+  },
+  {
+   "form": "20-F",
+   "filed": "2025-03-31",
+   "period": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713225000006/sharkninja-20241231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713225000006/0001957132-25-000006-index.htm"
+  },
+  {
+   "form": "20-F",
+   "filed": "2024-03-01",
+   "period": "2023-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713224000008/sharkninja-20231231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713224000008/0001957132-24-000008-index.htm"
+  }
+ ],
+ "note": null,
+ "earnings": [
+  {
+   "period": "2025-12-31",
+   "actual": 1.93,
+   "estimate": 1.8581,
+   "surprise_pct": 3.8695,
+   "result": "beat"
+  },
+  {
+   "period": "2026-03-31",
+   "actual": 1.09,
+   "estimate": 1.0618,
+   "surprise_pct": 2.6559,
+   "result": "beat"
+  },
+  {
+   "period": "2026-06-30",
+   "actual": 1.26,
+   "estimate": 1.1382,
+   "surprise_pct": 10.7011,
+   "result": "beat"
+  },
+  {
+   "period": "2026-09-30",
+   "actual": 2.34,
+   "estimate": 1.927,
+   "surprise_pct": 21.4323,
+   "result": "beat"
+  }
+ ],
+ "earnings_checked": "2026-12-08",
+ "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 10,
+   "buy": 13,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.62,
+   "consensus": "Buy",
+   "analysts": 24
+  },
+  {
+   "period": "2026-11-01",
+   "strong_buy": 8,
+   "buy": 13,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.68,
+   "consensus": "Buy",
+   "analysts": 22
+  },
+  {
+   "period": "2026-10-01",
+   "strong_buy": 8,
+   "buy": 13,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.68,
+   "consensus": "Buy",
+   "analysts": 22
+  },
+  {
+   "period": "2026-09-01",
+   "strong_buy": 8,
+   "buy": 13,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.68,
+   "consensus": "Buy",
+   "analysts": 22
+  }
+ ],
+ "ratings_checked": "2026-12-08",
+ "price_target": null,
+ "price_target_checked": null,
+ "target_sources": {}
+}

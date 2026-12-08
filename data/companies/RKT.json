@@ -1,0 +1,297 @@
+{
+ "ticker": "RKT",
+ "name": "Rocket Companies",
+ "cik": 1805284,
+ "indexes": [
+  "SPX"
+ ],
+ "fiscal_year_end": "12-31",
+ "sources": {
+  "revenue": "RevenuesNetOfInterestExpense",
+  "gross_profit": null,
+  "operating_income": null,
+  "eps_diluted": "EarningsPerShareDiluted"
+ },
+ "quarters": [
+  {
+   "fiscal_period": "FY2024 Q4",
+   "period_start": "2024-10-01",
+   "period_end": "2024-12-31",
+   "revenue": 1769614000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 0.28,
+   "derived": [
+    "revenue",
+    "eps_diluted"
+   ]
+  },
+  {
+   "fiscal_period": "FY2025 Q1",
+   "period_start": "2025-01-01",
+   "period_end": "2025-03-31",
+   "revenue": 1101000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": -0.08,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q2",
+   "period_start": "2025-04-01",
+   "period_end": "2025-06-30",
+   "revenue": 1451000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": -0.01,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q3",
+   "period_start": "2025-07-01",
+   "period_end": "2025-09-30",
+   "revenue": 1695000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": -0.06,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q4",
+   "period_start": "2025-10-01",
+   "period_end": "2025-12-31",
+   "revenue": 2448000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 0.07,
+   "derived": [
+    "revenue",
+    "eps_diluted"
+   ]
+  },
+  {
+   "fiscal_period": "FY2026 Q1",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "revenue": 2941000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 0.1,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q2",
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "revenue": 2784000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 0.08,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q3",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "revenue": 3284000000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 0.25,
+   "derived": []
+  }
+ ],
+ "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "period": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026068434/rkt-20260930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026068434/0001628280-26-068434-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-07",
+   "period": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026054577/rkt-20260630.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026054577/0001628280-26-054577-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-12",
+   "period": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026033694/rkt-20260331.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026033694/0001628280-26-033694-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-03-02",
+   "period": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/0001628280-26-013283-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-06",
+   "period": "2025-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000136/rkt-20250930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000136/0001805284-25-000136-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-08",
+   "period": "2025-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000088/rkt-20250630.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000088/0001805284-25-000088-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-09",
+   "period": "2025-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000065/rkt-20250331.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000065/0001805284-25-000065-index.htm"
+  },
+  {
+   "form": "10-K/A",
+   "filed": "2025-04-28",
+   "period": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000046/rkt-20241231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000046/0001805284-25-000046-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-03-03",
+   "period": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000010/rkt-20241231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000010/0001805284-25-000010-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-12",
+   "period": "2024-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000176/rkt-20240930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000176/0001805284-24-000176-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-06",
+   "period": "2024-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000137/rkt-20240630.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000137/0001805284-24-000137-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-02-27",
+   "period": "2023-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000009/rkt-20231231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000009/0001805284-24-000009-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2023-03-01",
+   "period": "2022-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528423000011/rkt-20221231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528423000011/0001805284-23-000011-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2022-03-01",
+   "period": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528422000011/rkt-20211231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528422000011/0001805284-22-000011-index.htm"
+  }
+ ],
+ "note": null,
+ "earnings": [
+  {
+   "period": "2025-12-31",
+   "actual": 0.11,
+   "estimate": 0.0875,
+   "surprise_pct": 25.7143,
+   "result": "beat"
+  },
+  {
+   "period": "2026-03-31",
+   "actual": 0.15,
+   "estimate": 0.1187,
+   "surprise_pct": 26.369,
+   "result": "beat"
+  },
+  {
+   "period": "2026-06-30",
+   "actual": 0.16,
+   "estimate": 0.169,
+   "surprise_pct": -5.3254,
+   "result": "miss"
+  },
+  {
+   "period": "2026-09-30",
+   "actual": 0.15,
+   "estimate": 0.145,
+   "surprise_pct": 3.4483,
+   "result": "beat"
+  }
+ ],
+ "earnings_checked": "2026-12-08",
+ "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 4,
+   "buy": 7,
+   "hold": 9,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 2.25,
+   "consensus": "Buy",
+   "analysts": 20
+  },
+  {
+   "period": "2026-11-01",
+   "strong_buy": 5,
+   "buy": 7,
+   "hold": 9,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 2.19,
+   "consensus": "Buy",
+   "analysts": 21
+  },
+  {
+   "period": "2026-10-01",
+   "strong_buy": 5,
+   "buy": 7,
+   "hold": 9,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 2.19,
+   "consensus": "Buy",
+   "analysts": 21
+  },
+  {
+   "period": "2026-09-01",
+   "strong_buy": 5,
+   "buy": 7,
+   "hold": 10,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 2.23,
+   "consensus": "Buy",
+   "analysts": 22
+  }
+ ],
+ "ratings_checked": "2026-12-08",
+ "price_target": {
+  "mean": 15,
+  "high": 16,
+  "low": 13,
+  "median": 16,
+  "as_of": "2026-12-08",
+  "source": "fmp"
+ },
+ "price_target_checked": "2026-12-08",
+ "target_sources": {
+  "fmp": {
+   "status": "covered",
+   "checked": "2026-12-08"
+  }
+ }
+}
