@@ -14,16 +14,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q2",
-   "period_start": "2024-08-01",
-   "period_end": "2024-10-31",
-   "revenue": 3946771000,
-   "gross_profit": null,
-   "operating_income": null,
-   "eps_diluted": 4.85,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q3",
    "period_start": "2024-11-01",
    "period_end": "2025-01-31",
@@ -98,9 +88,26 @@
    "operating_income": null,
    "eps_diluted": 7.37,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q2",
+   "period_start": "2026-08-01",
+   "period_end": "2026-10-31",
+   "revenue": 5879075000,
+   "gross_profit": null,
+   "operating_income": null,
+   "eps_diluted": 5.95,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-08",
+   "period": "2026-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/casy-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/0000726958-26-000094-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-09-08",
@@ -172,13 +179,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695824000046/0000726958-24-000046-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-03-11",
-   "period": "2024-01-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695824000010/casy-20240131.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695824000010/0000726958-24-000010-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2023-06-23",
    "period": "2023-04-30",
@@ -195,13 +195,6 @@
  ],
  "note": null,
  "earnings": [
-  {
-   "period": "2025-12-31",
-   "actual": 5.53,
-   "estimate": 5.2734,
-   "surprise_pct": 4.8659,
-   "result": "beat"
-  },
   {
    "period": "2026-03-31",
    "actual": 3.49,
@@ -222,9 +215,16 @@
    "estimate": 6.8885,
    "surprise_pct": 6.9899,
    "result": "beat"
+  },
+  {
+   "period": "2026-12-31",
+   "actual": 5.95,
+   "estimate": 5.9642,
+   "surprise_pct": -0.2381,
+   "result": "miss"
   }
  ],
- "earnings_checked": "2026-12-08",
+ "earnings_checked": "2026-12-10",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -271,7 +271,7 @@
    "analysts": 27
   }
  ],
- "ratings_checked": "2026-12-08",
+ "ratings_checked": "2026-12-10",
  "price_target": null,
  "price_target_checked": "2026-11-10",
  "target_sources": {
