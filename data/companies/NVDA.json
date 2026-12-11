@@ -15,16 +15,6 @@
  },
  "quarters": [
   {
-   "fiscal_period": "FY2025 Q3",
-   "period_start": "2024-07-29",
-   "period_end": "2024-10-27",
-   "revenue": 35082000000,
-   "gross_profit": 26156000000,
-   "operating_income": 21869000000,
-   "eps_diluted": 0.78,
-   "derived": []
-  },
-  {
    "fiscal_period": "FY2025 Q4",
    "period_start": "2024-10-28",
    "period_end": "2025-01-26",
@@ -103,9 +93,26 @@
    "operating_income": 63734000000,
    "eps_diluted": 2.46,
    "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q3",
+   "period_start": "2026-07-27",
+   "period_end": "2026-10-25",
+   "revenue": 115844000000,
+   "gross_profit": 86676000000,
+   "operating_income": 77520000000,
+   "eps_diluted": 2.7,
+   "derived": []
   }
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-12-09",
+   "period": "2026-10-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-26",
@@ -170,13 +177,6 @@
    "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.htm"
   },
   {
-   "form": "10-Q",
-   "filed": "2024-05-29",
-   "period": "2024-04-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/0001045810-24-000124-index.htm"
-  },
-  {
    "form": "10-K",
    "filed": "2024-02-21",
    "period": "2024-01-28",
@@ -229,7 +229,7 @@
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-10",
+ "earnings_checked": "2026-12-11",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -276,7 +276,7 @@
    "analysts": 69
   }
  ],
- "ratings_checked": "2026-12-10",
+ "ratings_checked": "2026-12-11",
  "price_target": {
   "mean": 340.03,
   "high": 515,
