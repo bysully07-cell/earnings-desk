@@ -235,12 +235,12 @@
   {
    "period": "2026-12-31",
    "actual": 2.65,
-   "estimate": 2.0934,
-   "surprise_pct": 26.5883,
+   "estimate": 2.0925,
+   "surprise_pct": 26.6428,
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-11",
+ "earnings_checked": "2026-12-15",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -287,7 +287,7 @@
    "analysts": 43
   }
  ],
- "ratings_checked": "2026-12-11",
+ "ratings_checked": "2026-12-15",
  "price_target": {
   "mean": 166.95,
   "high": 200,
