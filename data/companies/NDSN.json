@@ -212,13 +212,6 @@
  "note": null,
  "earnings": [
   {
-   "period": "2025-12-31",
-   "actual": 3.03,
-   "estimate": 2.9869,
-   "surprise_pct": 1.443,
-   "result": "beat"
-  },
-  {
    "period": "2026-03-31",
    "actual": 2.37,
    "estimate": 2.4233,
@@ -238,9 +231,16 @@
    "estimate": 3.1657,
    "surprise_pct": 2.6629,
    "result": "beat"
+  },
+  {
+   "period": "2026-12-31",
+   "actual": 3.52,
+   "estimate": 3.5324,
+   "surprise_pct": -0.351,
+   "result": "miss"
   }
  ],
- "earnings_checked": "2026-12-15",
+ "earnings_checked": "2026-12-16",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -287,7 +287,7 @@
    "analysts": 15
   }
  ],
- "ratings_checked": "2026-12-15",
+ "ratings_checked": "2026-12-16",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}
