@@ -222,14 +222,14 @@
    "result": "beat"
   },
   {
-   "period": "2027-06-30",
+   "period": "2026-12-31",
    "actual": 1.41,
    "estimate": 1.3942,
    "surprise_pct": 1.1333,
    "result": "beat"
   }
  ],
- "earnings_checked": "2026-12-17",
+ "earnings_checked": "2026-12-18",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -276,7 +276,7 @@
    "analysts": 27
   }
  ],
- "ratings_checked": "2026-12-17",
+ "ratings_checked": "2026-12-18",
  "price_target": null,
  "price_target_checked": "2026-11-10",
  "target_sources": {
@@ -286,7 +286,7 @@
   },
   "alphavantage": {
    "status": "not_covered",
-   "checked": "2026-12-01"
+   "checked": "2026-12-18"
   }
  }
 }
