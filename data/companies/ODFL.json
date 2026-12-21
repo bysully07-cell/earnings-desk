@@ -3,8 +3,7 @@
  "name": "Old Dominion",
  "cik": 878927,
  "indexes": [
-  "SPX",
-  "NDX"
+  "SPX"
  ],
  "fiscal_year_end": "12-31",
  "sources": {
@@ -227,7 +226,7 @@
    "result": "inline"
   }
  ],
- "earnings_checked": "2026-12-18",
+ "earnings_checked": "2026-12-21",
  "ratings": [
   {
    "period": "2026-12-01",
@@ -274,7 +273,7 @@
    "analysts": 31
   }
  ],
- "ratings_checked": "2026-12-18",
+ "ratings_checked": "2026-12-21",
  "price_target": null,
  "price_target_checked": null,
  "target_sources": {}

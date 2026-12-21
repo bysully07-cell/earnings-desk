@@ -1,0 +1,203 @@
+{
+ "ticker": "MDLN",
+ "name": "Medline Inc.",
+ "cik": 2046386,
+ "indexes": [
+  "NDX"
+ ],
+ "fiscal_year_end": "12-31",
+ "sources": {
+  "revenue": "Revenues",
+  "gross_profit": "GrossProfit",
+  "operating_income": "OperatingIncomeLoss",
+  "eps_diluted": "EarningsPerShareDiluted"
+ },
+ "quarters": [
+  {
+   "fiscal_period": "FY2025 Q1",
+   "period_start": "2025-01-01",
+   "period_end": "2025-03-29",
+   "revenue": 6644000000,
+   "gross_profit": 1824000000,
+   "operating_income": 571000000,
+   "eps_diluted": null,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q2",
+   "period_start": "2025-03-30",
+   "period_end": "2025-06-28",
+   "revenue": 6886000000,
+   "gross_profit": 1905000000,
+   "operating_income": 642000000,
+   "eps_diluted": null,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q3",
+   "period_start": "2025-06-29",
+   "period_end": "2025-09-27",
+   "revenue": 7115000000,
+   "gross_profit": 1875000000,
+   "operating_income": 574000000,
+   "eps_diluted": null,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q4",
+   "period_start": "2025-09-28",
+   "period_end": "2025-12-31",
+   "revenue": 7787000000,
+   "gross_profit": 1914000000,
+   "operating_income": 425000000,
+   "eps_diluted": null,
+   "derived": [
+    "revenue",
+    "gross_profit",
+    "operating_income"
+   ]
+  },
+  {
+   "fiscal_period": "FY2026 Q1",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-28",
+   "revenue": 7352000000,
+   "gross_profit": 1841000000,
+   "operating_income": 422000000,
+   "eps_diluted": 0.16,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q2",
+   "period_start": "2026-03-29",
+   "period_end": "2026-06-27",
+   "revenue": 7685000000,
+   "gross_profit": 2215000000,
+   "operating_income": 395000000,
+   "eps_diluted": 0.07,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q3",
+   "period_start": "2026-06-28",
+   "period_end": "2026-09-26",
+   "revenue": 7856000000,
+   "gross_profit": 1925000000,
+   "operating_income": 500000000,
+   "eps_diluted": 0.22,
+   "derived": []
+  }
+ ],
+ "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "period": "2026-09-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000063/mdln-20260926.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000063/0002046386-26-000063-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-05",
+   "period": "2026-06-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000051/mdln-20260627.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000051/0002046386-26-000051-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-06",
+   "period": "2026-03-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000026/mdln-20260328.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000026/0002046386-26-000026-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-25",
+   "period": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/0002046386-26-000009-index.htm"
+  }
+ ],
+ "note": null,
+ "earnings": [
+  {
+   "period": "2025-12-31",
+   "actual": 0.43,
+   "estimate": 0.2541,
+   "surprise_pct": 69.2247,
+   "result": "beat"
+  },
+  {
+   "period": "2026-03-31",
+   "actual": 0.33,
+   "estimate": 0.3014,
+   "surprise_pct": 9.4891,
+   "result": "beat"
+  },
+  {
+   "period": "2026-06-30",
+   "actual": 0.5,
+   "estimate": 0.3285,
+   "surprise_pct": 52.207,
+   "result": "beat"
+  },
+  {
+   "period": "2026-09-30",
+   "actual": 0.44,
+   "estimate": 0.3551,
+   "surprise_pct": 23.9088,
+   "result": "beat"
+  }
+ ],
+ "earnings_checked": "2026-12-21",
+ "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 11,
+   "buy": 15,
+   "hold": 7,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.88,
+   "consensus": "Buy",
+   "analysts": 33
+  },
+  {
+   "period": "2026-11-01",
+   "strong_buy": 12,
+   "buy": 15,
+   "hold": 7,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.85,
+   "consensus": "Buy",
+   "analysts": 34
+  },
+  {
+   "period": "2026-10-01",
+   "strong_buy": 12,
+   "buy": 15,
+   "hold": 7,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.85,
+   "consensus": "Buy",
+   "analysts": 34
+  },
+  {
+   "period": "2026-09-01",
+   "strong_buy": 12,
+   "buy": 15,
+   "hold": 7,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.85,
+   "consensus": "Buy",
+   "analysts": 34
+  }
+ ],
+ "ratings_checked": "2026-12-21",
+ "price_target": null,
+ "price_target_checked": null,
+ "target_sources": {}
+}

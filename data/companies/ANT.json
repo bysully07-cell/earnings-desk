@@ -1,0 +1,32 @@
+{
+ "ticker": "ANT",
+ "name": "Anthropic",
+ "cik": 2130357,
+ "indexes": [
+  "NDX"
+ ],
+ "fiscal_year_end": null,
+ "sources": {},
+ "quarters": [],
+ "filings": [],
+ "note": "no US-GAAP quarterly revenue (foreign filer or non-standard tags)",
+ "earnings": [],
+ "earnings_checked": "2026-12-21",
+ "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 9,
+   "buy": 8,
+   "hold": 3,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.7,
+   "consensus": "Buy",
+   "analysts": 20
+  }
+ ],
+ "ratings_checked": "2026-12-21",
+ "price_target": null,
+ "price_target_checked": null,
+ "target_sources": {}
+}
