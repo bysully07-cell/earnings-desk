@@ -1,0 +1,284 @@
+{
+ "ticker": "ROIV",
+ "name": "Roivant Sciences",
+ "cik": 1635088,
+ "indexes": [
+  "SPX"
+ ],
+ "fiscal_year_end": "03-31",
+ "sources": {
+  "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "gross_profit": "derived: revenue - cost of revenue (CostOfRevenue)",
+  "operating_income": "OperatingIncomeLoss",
+  "eps_diluted": "EarningsPerShareDiluted"
+ },
+ "quarters": [
+  {
+   "fiscal_period": "FY2025 Q3",
+   "period_start": "2024-10-01",
+   "period_end": "2024-12-31",
+   "revenue": 9018000,
+   "gross_profit": null,
+   "operating_income": -274381000,
+   "eps_diluted": 0.23,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2025 Q4",
+   "period_start": "2025-01-01",
+   "period_end": "2025-03-31",
+   "revenue": 7570000,
+   "gross_profit": null,
+   "operating_income": -284965000,
+   "eps_diluted": -0.31,
+   "derived": [
+    "revenue",
+    "operating_income",
+    "eps_diluted"
+   ]
+  },
+  {
+   "fiscal_period": "FY2026 Q1",
+   "period_start": "2025-04-01",
+   "period_end": "2025-06-30",
+   "revenue": 2170000,
+   "gross_profit": null,
+   "operating_income": -284922000,
+   "eps_diluted": -0.33,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q2",
+   "period_start": "2025-07-01",
+   "period_end": "2025-09-30",
+   "revenue": 1571000,
+   "gross_profit": 1460000,
+   "operating_income": -306233000,
+   "eps_diluted": -0.17,
+   "derived": [
+    "gross_profit"
+   ]
+  },
+  {
+   "fiscal_period": "FY2026 Q3",
+   "period_start": "2025-10-01",
+   "period_end": "2025-12-31",
+   "revenue": 1999000,
+   "gross_profit": null,
+   "operating_income": -339153000,
+   "eps_diluted": -0.38,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2026 Q4",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "revenue": 2520000,
+   "gross_profit": null,
+   "operating_income": 415240000,
+   "eps_diluted": 0.42,
+   "derived": [
+    "revenue",
+    "operating_income",
+    "eps_diluted"
+   ]
+  },
+  {
+   "fiscal_period": "FY2027 Q1",
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "revenue": 1442000,
+   "gross_profit": null,
+   "operating_income": -365993000,
+   "eps_diluted": -0.26,
+   "derived": []
+  },
+  {
+   "fiscal_period": "FY2027 Q2",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "revenue": 35121000,
+   "gross_profit": 31774000,
+   "operating_income": -268049000,
+   "eps_diluted": -0.27,
+   "derived": [
+    "gross_profit"
+   ]
+  }
+ ],
+ "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "period": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/0001635088-26-000132-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-06",
+   "period": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000090/roiv-20260630.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000090/0001635088-26-000090-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-05-20",
+   "period": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/roiv-20260331.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/0001635088-26-000061-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-02-06",
+   "period": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000011/roiv-20251231.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000011/0001635088-26-000011-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-10",
+   "period": "2025-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508825000016/roiv-20250930.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508825000016/0001635088-25-000016-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-11",
+   "period": "2025-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125030001/ef20050394_10q.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125030001/0001140361-25-030001-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-05-29",
+   "period": "2025-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125020715/ef20047582_10k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125020715/0001140361-25-020715-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-02-10",
+   "period": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125003661/ef20039028_10q.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036125003661/0001140361-25-003661-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-12",
+   "period": "2024-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124046019/ef20034554_10q.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124046019/0001140361-24-046019-index.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-09",
+   "period": "2024-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124036642/ef20030921_10q.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124036642/0001140361-24-036642-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-05-30",
+   "period": "2024-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124028145/ef20026301_10k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036124028145/0001140361-24-028145-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2023-06-28",
+   "period": "2023-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036123031798/brhc20054745_10k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036123031798/0001140361-23-031798-index.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2022-06-28",
+   "period": "2022-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000119312522183362/d307489d10k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1635088/000119312522183362/0001193125-22-183362-index.htm"
+  }
+ ],
+ "note": null,
+ "earnings": [
+  {
+   "period": "2025-12-31",
+   "actual": -0.38,
+   "estimate": -0.324,
+   "surprise_pct": -17.284,
+   "result": "miss"
+  },
+  {
+   "period": "2026-03-31",
+   "actual": -0.58,
+   "estimate": -0.3523,
+   "surprise_pct": -64.6324,
+   "result": "miss"
+  },
+  {
+   "period": "2026-06-30",
+   "actual": -0.26,
+   "estimate": -0.336,
+   "surprise_pct": 22.619,
+   "result": "beat"
+  },
+  {
+   "period": "2026-09-30",
+   "actual": -0.29,
+   "estimate": -0.3871,
+   "surprise_pct": 25.084,
+   "result": "beat"
+  }
+ ],
+ "earnings_checked": "2026-12-23",
+ "ratings": [
+  {
+   "period": "2026-12-01",
+   "strong_buy": 9,
+   "buy": 8,
+   "hold": 3,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.7,
+   "consensus": "Buy",
+   "analysts": 20
+  },
+  {
+   "period": "2026-11-01",
+   "strong_buy": 9,
+   "buy": 8,
+   "hold": 3,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.7,
+   "consensus": "Buy",
+   "analysts": 20
+  },
+  {
+   "period": "2026-10-01",
+   "strong_buy": 9,
+   "buy": 9,
+   "hold": 2,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.65,
+   "consensus": "Buy",
+   "analysts": 20
+  },
+  {
+   "period": "2026-09-01",
+   "strong_buy": 8,
+   "buy": 9,
+   "hold": 2,
+   "sell": 0,
+   "strong_sell": 0,
+   "score": 1.68,
+   "consensus": "Buy",
+   "analysts": 19
+  }
+ ],
+ "ratings_checked": "2026-12-23",
+ "price_target": null,
+ "price_target_checked": null,
+ "target_sources": {}
+}
